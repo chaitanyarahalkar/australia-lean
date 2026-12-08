@@ -1,0 +1,8 @@
+family,kind,basis,count
+numbering,duplicateDesignation,proved,72
+outdated,expired,reading,10
+reference,danglingRef,proved,160
+reference,refToInactive,proved,232
+reference,wrongReference,mechanical,17
+wording,punctuation,proved,42
+wording,wrongWord,reading,2

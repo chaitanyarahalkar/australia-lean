@@ -1,0 +1,80 @@
+{
+ "faults": 535,
+ "by_family": {
+  "numbering": 72,
+  "outdated": 10,
+  "reference": 409,
+  "wording": 44
+ },
+ "by_basis": {
+  "proved": 506,
+  "reading": 12,
+  "mechanical": 17
+ },
+ "by_corpus": {
+  "act": 260,
+  "instrument": 263,
+  "constitution": 12
+ },
+ "by_kind": [
+  {
+   "family": "numbering",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 72
+  },
+  {
+   "family": "outdated",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 160
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 232
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 17
+  },
+  {
+   "family": "wording",
+   "kind": "punctuation",
+   "basis": "proved",
+   "count": 42
+  },
+  {
+   "family": "wording",
+   "kind": "wrongWord",
+   "basis": "reading",
+   "count": 2
+  }
+ ],
+ "model": {
+  "constitution_titles": 1,
+  "constitution_units": 137,
+  "constitution_provisions": 242,
+  "constitution_units_not_in_force": 1,
+  "act_titles": 1230,
+  "act_units": 96275,
+  "act_provisions": 897475,
+  "act_units_not_in_force": 19849,
+  "act_titles_unstructured": 36,
+  "instrument_titles": 4071,
+  "instrument_units": 74573,
+  "instrument_provisions": 498036,
+  "instrument_titles_unstructured": 19513,
+  "instrument_units_not_in_force": 9319,
+  "references_proved": 204407
+ }
+}
