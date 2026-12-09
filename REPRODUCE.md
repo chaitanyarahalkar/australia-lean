@@ -7,8 +7,8 @@ lake build            # every theorem, checked by Lean's kernel
 tools/audit.sh        # no sorry, no native_decide, no axiom declarations; prints the axioms behind sample theorems
 ```
 
-The full build compiles a few thousand modules; with four parallel workers it wants about 12 GB of memory.
-`tools/run_lake.sh <log>` retries the build (lake resumes) if a worker is killed.
+The full build compiles 14,567 modules, in about 35 minutes with four parallel workers. `tools/run_lake.sh <log>`
+retries the build (lake resumes) if a worker is killed.
 
 ## Rebuild the generated layers
 

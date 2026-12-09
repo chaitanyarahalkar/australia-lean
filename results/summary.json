@@ -1,19 +1,19 @@
 {
- "faults": 535,
+ "faults": 530,
  "by_family": {
   "numbering": 72,
   "outdated": 10,
-  "reference": 409,
+  "reference": 404,
   "wording": 44
  },
  "by_basis": {
-  "proved": 506,
+  "proved": 501,
   "reading": 12,
   "mechanical": 17
  },
  "by_corpus": {
-  "act": 260,
-  "instrument": 263,
+  "act": 258,
+  "instrument": 260,
   "constitution": 12
  },
  "by_kind": [
@@ -33,13 +33,13 @@
    "family": "reference",
    "kind": "danglingRef",
    "basis": "proved",
-   "count": 160
+   "count": 158
   },
   {
    "family": "reference",
    "kind": "refToInactive",
    "basis": "proved",
-   "count": 232
+   "count": 229
   },
   {
    "family": "reference",

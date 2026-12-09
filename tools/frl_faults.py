@@ -83,7 +83,13 @@ def main():
             u = titles[tid]['byKey'][key]
             return next((w for p, w in u['text'] if p == path), '')
 
+        seen = set()
+
         def emit(c):
+            # one candidate an identifier: a citation printed twice in one subdivision is one fault
+            if c['id'] in seen:
+                return
+            seen.add(c['id'])
             t = titles[c['site'][0]]
             c['site_id'] = COLL_ID[t['coll']] + (t['id'] + '/' if t['coll'] != 'Constitution' else '') + c['site'][1] + ('/' + c['site'][2] if c['site'][2] else '')
             c['citation'] = cite(t, c['site'][1], c['site'][2])

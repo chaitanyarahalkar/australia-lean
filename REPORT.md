@@ -40,12 +40,12 @@ A unit is a section of an Act (or a clause or item of one of its Schedules), a r
 
 ## Faults
 
-535 faults, 506 of them proved from the official structure. Every fault is a `Fault` value in `AuLaw/Faults` (with a theorem that it sits on an existing provision and that its evidence checks) and a line in `data/faults.jsonl`. Every fault was kept only after a reading of its words confirmed it.
+530 faults, 501 of them proved from the official structure. Every fault is a `Fault` value in `AuLaw/Faults` (with a theorem that it sits on an existing provision and that its evidence checks) and a line in `data/faults.jsonl`. Every fault was kept only after a reading of its words confirmed it.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
-| reference | refToInactive | cites law that is repealed, renumbered or moved | 232 | 232 |
-| reference | danglingRef | cites something that does not exist | 160 | 160 |
+| reference | refToInactive | cites law that is repealed, renumbered or moved | 229 | 229 |
+| reference | danglingRef | cites something that does not exist | 158 | 158 |
 | reference | wrongReference | cites something that exists but cannot be the one meant | 17 | 0 |
 | numbering | duplicateDesignation | two subdivisions with one designation | 72 | 72 |
 | wording | punctuation | punctuation or parentheses | 42 | 42 |
@@ -55,8 +55,8 @@ A unit is a section of an Act (or a clause or item of one of its Schedules), a r
 | Corpus | Faults |
 |---|---:|
 | Constitution | 12 |
-| Acts | 260 |
-| Legislative instruments | 263 |
+| Acts | 258 |
+| Legislative instruments | 260 |
 
 Titles with the most faults:
 
@@ -64,7 +64,7 @@ Titles with the most faults:
 |---|---:|
 | [Corporations Regulations 2001](https://www.legislation.gov.au/F2001B00274/latest/text) | 37 |
 | [Income Tax Assessment Act 1997](https://www.legislation.gov.au/C2004A05138/latest/text) | 19 |
-| [Veterans' Entitlements Regulations 1986](https://www.legislation.gov.au/F1996B00223/latest/text) | 18 |
+| [Veterans' Entitlements Regulations 1986](https://www.legislation.gov.au/F1996B00223/latest/text) | 15 |
 | [Corporations Act 2001](https://www.legislation.gov.au/C2004A00818/latest/text) | 14 |
 | [Social Security Act 1991](https://www.legislation.gov.au/C2004A04121/latest/text) | 14 |
 | [Migration Regulations 1994](https://www.legislation.gov.au/F1996B03551/latest/text) | 12 |
@@ -75,9 +75,9 @@ Titles with the most faults:
 | [Australian Education Regulations 2023](https://www.legislation.gov.au/F2023L01020/latest/text) | 7 |
 | [Competition and Consumer Act 2010](https://www.legislation.gov.au/C2004A00109/latest/text) | 6 |
 | [Higher Education Support Act 2003](https://www.legislation.gov.au/C2004A01234/latest/text) | 6 |
-| [Superannuation Act 1976](https://www.legislation.gov.au/C2004A01462/latest/text) | 6 |
 | [Fisheries Levy Act 1984](https://www.legislation.gov.au/C2004A03015/latest/text) | 6 |
+| [Wine Australia Regulations 2018](https://www.legislation.gov.au/F2018L00286/latest/text) | 6 |
 
 ## Review
 
-The checks found 1,917 candidate faults. Each was read, with the words of the provision, its context, the target and the target's subdivisions and amendment history, and kept only if the reading confirmed it; when in doubt, it was not kept. Most rejections are of three sorts: a reference to a repealed provision made on purpose (a transitional or saving provision, or one speaking of the law as it stood), a reference to another law the clause names in words the checks do not read, and a structure the parser misread. The verdicts and their reasons are in `data/verify/triage.jsonl`.
+The checks found 1,886 candidate faults. Each was read, with the words of the provision, its context, the target and the target's subdivisions and amendment history, and kept only if the reading confirmed it; when in doubt, it was not kept. Most rejections are of three sorts: a reference to a repealed provision made on purpose (a transitional or saving provision, or one speaking of the law as it stood), a reference to another law the clause names in words the checks do not read, and a structure the parser misread. The verdicts and their reasons are in `data/verify/triage.jsonl`.

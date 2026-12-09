@@ -60,17 +60,17 @@ the official sources.
 ![Faults by kind](visualisations/01-faults-by-kind.png)
 
 <!-- results:start -->
-Every fault, with how it is known: [results/index.html](results/index.html) (totals and a searchable table of all 535).
+Every fault, with how it is known: [results/index.html](results/index.html) (totals and a searchable table of all 530).
 
 | File | Holds | Rows |
 |---|---|---:|
-| [faults.csv](results/faults.csv) / .jsonl / .json / .parquet / .xlsx / .sqlite | every fault | 535 |
-| [by-family/reference.csv](results/by-family/reference.csv) / .jsonl | reference faults | 409 |
+| [faults.csv](results/faults.csv) / .jsonl / .json / .parquet / .xlsx / .sqlite | every fault | 530 |
+| [by-family/reference.csv](results/by-family/reference.csv) / .jsonl | reference faults | 404 |
 | [by-family/numbering.csv](results/by-family/numbering.csv) / .jsonl | numbering faults | 72 |
 | [by-family/wording.csv](results/by-family/wording.csv) / .jsonl | wording faults | 44 |
 | [by-family/logic.csv](results/by-family/logic.csv) / .jsonl | logic faults | 0 |
 | [by-family/outdated.csv](results/by-family/outdated.csv) / .jsonl | outdated faults | 10 |
-| [proved.csv](results/proved.csv) / .jsonl | proved in Lean | 506 |
+| [proved.csv](results/proved.csv) / .jsonl | proved in Lean | 501 |
 | [mechanical.csv](results/mechanical.csv) / .jsonl | found by a fixed check, not proved | 17 |
 | [reading.csv](results/reading.csv) / .jsonl | found in reading the Constitution, confirmed by a second reading | 12 |
 | [summary.json](results/summary.json) / .csv | counts by family, kind and basis | 7 |
@@ -107,7 +107,8 @@ lake build
 tools/audit.sh
 ```
 
-Lean 4.35, core only. No `sorry`, no axioms beyond Lean's standard ones, no `native_decide`. How to rebuild the
+Lean 4.35, core only. No `sorry`, no axioms beyond Lean's standard ones, no `native_decide`. The full build compiles
+14,567 modules, in about 35 minutes with four parallel workers. How to rebuild the
 generated layers from the official sources: [REPRODUCE.md](REPRODUCE.md).
 
 ## Limits
