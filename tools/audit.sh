@@ -16,7 +16,7 @@ pick() {  # the first file under $1 with a theorem, and that theorem
   imports="$imports $(echo "${f%.lean}" | tr / .)"; prints="$prints
 #print axioms $ns.$th"
 }
-for d in AuLaw/Act/C2004A00818 AuLaw/Instr AuLaw/Rules AuLaw/Faults/DanglingRef AuLaw/Faults/RefToInactive AuLaw/Faults/Punctuation; do pick "$d"; done
+for d in AuLaw/Act/C2004A00818 AuLaw/Instr AuLaw/Rules AuLaw/Faults/DanglingRef AuLaw/Faults/RefToInactive AuLaw/Faults/Punctuation AuLaw/Loopholes.lean; do pick "$d"; done
 for ix in AuLaw/Const/Index.lean AuLaw/Act/C2004A00818/Index.lean; do
   [ -f "$ix" ] && imports="$imports $(echo "${ix%.lean}" | tr / .)" && prints="$prints
 #print axioms $(grep -m1 '^namespace ' "$ix" | cut -d' ' -f2).index"

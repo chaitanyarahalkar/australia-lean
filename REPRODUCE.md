@@ -51,11 +51,16 @@ Then:
 | Lean | `python3 tools/gen_lean.py build .` | `AuLaw/Const`, `AuLaw/Act`, `AuLaw/Instr`, `AuLaw/Faults`, roots |
 | Results | `python3 tools/export_results.py build .` | `results/`, `data/faults.jsonl`, the README's results section |
 | Report | `python3 tools/report.py build .` | `REPORT.md`, `visualisations/` |
+| Tax text for reading | `python3 tools/loophole_shards.py src/frl OUTDIR` | the tax Acts by area, as read (`OUTDIR/s*.txt`, `OUTDIR/units.jsonl`) |
+| Loophole check | `python3 tools/gen_loopholes.py check src/frl build data/loopholes/findings.jsonl OUT.jsonl` | each finding with its quotes and model checked, for the second reading |
+| Loopholes | `python3 tools/gen_loopholes.py gen src/frl build . data/loopholes/findings.jsonl data/verify/loopholes.jsonl` | `AuLaw/Loopholes.lean`, `results/loopholes*.csv`, `LOOPHOLES.md` (run the Lean step again afterwards so the root imports it) |
 
 The structure, the references and every candidate follow from the official text by these programs alone. Two inputs
 are judgments, kept in `data/`: the review of each candidate fault (`data/verify/triage.jsonl`: kept or not, and why),
 and the reading of the Constitution (`data/readings/const.jsonl`: the rules of each subdivision and the faults found in
-reading, each fault confirmed by a second reading recorded in `data/verify/triage.jsonl`). A judgment carries over to a
+reading, each fault confirmed by a second reading recorded in `data/verify/triage.jsonl`), and the reading of the tax
+Acts for loopholes (`data/loopholes/findings.jsonl`, made with `data/loopholes/reading_prompt.md`) with its second
+reading (`data/verify/loopholes.jsonl`, made with `data/loopholes/second_reading_prompt.md`). A judgment carries over to a
 later parse when the candidate's identifier (a hash of its kind, the citing provision, the target and the words) is the
 same.
 

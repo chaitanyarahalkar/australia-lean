@@ -296,8 +296,11 @@ def main():
     rules = ['AuLaw.Rules.Const'] if os.path.exists(os.path.join(root, 'AuLaw', 'Rules', 'Const.lean')) else []
     write(os.path.join(root, 'AuLaw', 'Rules.lean'), ''.join(f'import {m}\n' for m in rules))
     write(os.path.join(root, 'AuLaw.lean'), 'import AuLaw.Kernel.Basic\nimport AuLaw.Kernel.Index\nimport AuLaw.Kernel.Fault\n'
-          'import AuLaw.Kernel.Norm\nimport AuLaw.Structure\nimport AuLaw.Refs\nimport AuLaw.Rules\nimport AuLaw.Faults\n')
+          'import AuLaw.Kernel.Norm\nimport AuLaw.Structure\nimport AuLaw.Refs\nimport AuLaw.Rules\nimport AuLaw.Faults\n'
+          + ('import AuLaw.Loopholes\n' if os.path.exists(os.path.join(root, 'AuLaw', 'Loopholes.lean')) else ''))
     json.dump(lean_index, open(os.path.join(build, 'lean_index.json'), 'w'))
+    # where each unit is declared: (title, key) -> [module, declaration, subdivisions], for tools that cite units
+    json.dump({f'{t}|{k}': v for (t, k), v in where.items()}, open(os.path.join(build, 'lean_where.json'), 'w'))
     print(f'titles {len(titles)} units {len(where)} structure files {len(struct_mods)} refs {nrefs} in {len(ref_mods)} files '
           f'faults {sum(len(v) for v in by_kind.values())} in {len(fault_mods)} files')
 
